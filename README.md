@@ -6,7 +6,7 @@
 
 [![View Resume](https://img.shields.io/badge/View-Resume-2EA3F7?style=for-the-badge&logo=googledocs&logoColor=white)](https://github.com/GopiDO/Resume/blob/main/Gopikannan_S_Resume.pdf)
 [![Download PDF](https://img.shields.io/badge/Download-PDF-2EA3F7?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://raw.githubusercontent.com/GopiDO/Resume/main/Gopikannan_S_Resume.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/gopikannan-s)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/gopikannan-s-44299b277)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:gopikannando@gmail.com)
 
 </div>
